@@ -219,6 +219,7 @@ This list is a collection of the best Deno modules and resources.
 
 ## Integrations
 
+- [Mailtrap](https://docs.mailtrap.io/integrations/guides/deno) - Email API for transactional and bulk email, called from Deno with `fetch`.
 - [Netlify Edge Functions](https://docs.netlify.com/build/edge-functions/overview/) - Edge Functions connect the Netlify platform and workflow.
 - [Prisma Postgres](https://www.prisma.io/docs/guides/integrations/deno) - Managed Postgres database you can provision from a Deno Deploy project, with a free plan.
 - [Slack Custom Functions](https://docs.slack.dev/tools/deno-slack-sdk/guides/creating-custom-functions/) - Build custom Run On Slack functions using Deno.
