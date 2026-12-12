@@ -192,6 +192,7 @@ This list is a collection of the best Deno modules and resources.
 - [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy) - 🏆 Add dynamically generated GitHub Trophy on your readme
 - [globnotes](https://github.com/alexindigo/globnotes) - Self-hosted Markdown note-taking app for Obsidian vaults and nested folders, with full-text search and sandboxed plugins.
 - [Medusa Edge API Gateway](https://github.com/glastor-core/medusa) - Resilient Edge API Gateway and caching proxy on Deno Deploy with circuit breaker, single-flight deduplication, and Deno KV.
+- [Rajat Finance](https://github.com/AdityaRajGoel/sphpnp) - Free Indian stock research site whose market-data sync jobs run as Deno edge functions on self-hosted Supabase.
 - [ShopSavvy Deno Deploy](https://github.com/shopsavvy/deno-deploy-shopsavvy) - Deno Deploy router with Hono for product search, real-time pricing, and price history.
 - [The Official Showcase](https://deno.com/showcase) - The official showcase of Deno.
 
