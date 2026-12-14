@@ -14,3 +14,10 @@ timeout = 20
 
 [header]
 Accept = "text/html"
+
+# jsr.io's Cloudflare returns 403 to `Accept: text/html`, including for
+# packages that do not exist, so accepting 403 would hide real 404s.
+# Override that header for this host only. Live packages stay 200 and
+# removed packages still 404. Other hosts keep the global header.
+[hosts."jsr.io"]
+headers = { Accept = "*/*" }
