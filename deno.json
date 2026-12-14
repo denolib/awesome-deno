@@ -1,0 +1,6 @@
+{
+  "tasks": {
+    "check-links": "deno run --allow-net --allow-read --allow-env=GITHUB_TOKEN,GH_TOKEN scripts/check_links.ts",
+    "test": "deno test --allow-read scripts/check_links_test.ts"
+  }
+}

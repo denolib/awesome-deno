@@ -9,7 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v2
+      - uses: denoland/setup-deno@v2
         with:
-          args: --config .github/lychee.toml README.md
-          fail: true
+          deno-version: 2.x
+      - name: Check links
+        run: deno task check-links
