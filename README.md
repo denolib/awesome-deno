@@ -85,6 +85,7 @@ This list is a collection of the best Deno modules and resources.
 - [@iuioiua/redis](https://jsr.io/@iuioiua/redis) - Fast, lightweight Redis client built upon the Web Streams API.
 - [deno_mongo](https://github.com/denodrivers/mongo) - MongoDB database driver.
 - [kvdock](https://github.com/zisam-glitch/kvdock) - Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.
+- [kvport](https://github.com/basartuncay/kvport) - Deno.Kv-compatible client on a SQLite Durable Object, plus a CLI to scan, export, import and verify Deno KV data when moving to Cloudflare.
 - [maxminddb](https://github.com/josh-hemphill/maxminddb-wasm) - A library that enables the usage of MaxmindDB geoIP database files
 - [nessie](https://github.com/lmxrd/deno-nessie) - Create, migrate and rollback migrations for PostgreSQL, MySQL and SQLite.
 - [postgres](https://github.com/denodrivers/postgres) - Driver for PostgreSQL database.
