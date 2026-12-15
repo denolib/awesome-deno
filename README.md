@@ -77,6 +77,7 @@ This list is a collection of the best Deno modules and resources.
 - [yargs](https://github.com/yargs/yargs) - The modern, pirate-themed successor to optimist.
 
 ### Cloud APIs
+- [autotouch-js](https://github.com/Autotouch-AI/autotouch-js) - Official zero-dependency TypeScript SDK for the Autotouch AI B2B sales engagement REST API, usable via `jsr:@autotouch-ai/sdk`.
 - [aws-api](https://aws-api.danopia.deno.net/) - From-scratch Typescript AWS API client built for Deno.
 - [binance](https://github.com/sieblyio/binance) - Typed Binance REST API and WebSocket client with request signing, reconnects and resubscription, usable via `npm:binance`.
 - [sigflint](https://github.com/bompus/sigflint) - AWS Signature Version 4 and SigV4a request signing with no dependencies, for use with `fetch`.
