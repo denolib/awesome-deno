@@ -179,6 +179,7 @@ This list is a collection of the best Deno modules and resources.
 - [graphql-tag](https://github.com/deno-libs/graphql_tag) - GraphQL schema AST from template literal.
 - [linkpeek](https://github.com/thegruber/linkpeek) - Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.
 - [rpc](https://github.com/deno-libs/rpc) - JSONRPC server implementation for Deno.
+- [WebDecoy for Hono](https://github.com/WebDecoy/node/tree/main/packages/hono) - Hono middleware with tripwires, rate limits and other local rules.
 
 ### Webview
 - [webview](https://github.com/webview/webview_deno) - Deno bindings for webview, a tiny library for creating web-based desktop GUIs.
