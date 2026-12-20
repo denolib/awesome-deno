@@ -105,6 +105,7 @@ This list is a collection of the best Deno modules and resources.
 
 ### Image
 - [ImageScript](https://github.com/imagescript/ImageScript) - Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.
+- [veida](https://jsr.io/@veida/veida) - Zero-dependency TypeScript SDK for [Veida AI](https://veida.ai/) image generation and editing, usable via `jsr:@veida/veida`. *By [@Kirandai](https://github.com/Kirandai)*
 
 ### Logging
 - [LogTape](https://github.com/dahlia/logtape) - Simple logging library with zero dependencies for Deno/Node.js/Bun/browsers.
