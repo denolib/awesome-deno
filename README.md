@@ -179,6 +179,7 @@ This list is a collection of the best Deno modules and resources.
 - [forwarded](https://github.com/deno-libs/forwarded) - Deno port of `forwarded` library.
 - [gql](https://github.com/deno-libs/gql) - Universal GraphQL HTTP middleware.
 - [graphql-tag](https://github.com/deno-libs/graphql_tag) - GraphQL schema AST from template literal.
+- [hono-nano-pay](https://github.com/dhyabi2/hono-nano-pay) - Hono middleware that charges requests in Nano (XNO) with x402-style 402 responses, checked against your own Nano node.
 - [linkpeek](https://github.com/thegruber/linkpeek) - Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.
 - [rpc](https://github.com/deno-libs/rpc) - JSONRPC server implementation for Deno.
 - [WebDecoy for Hono](https://github.com/WebDecoy/node/tree/main/packages/hono) - Hono middleware with tripwires, rate limits and other local rules.
