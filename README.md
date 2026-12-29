@@ -84,6 +84,7 @@ This list is a collection of the best Deno modules and resources.
 
 ### Database
 - [@iuioiua/redis](https://jsr.io/@iuioiua/redis) - Fast, lightweight Redis client built upon the Web Streams API.
+- [AxioDB](https://github.com/nexoral/AxioDB) - Embedded JSON document database with zero native dependencies, ACID WAL transactions, and worker-thread vector search.
 - [deno_mongo](https://github.com/denodrivers/mongo) - MongoDB database driver.
 - [kvdock](https://github.com/zisam-glitch/kvdock) - Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.
 - [kvport](https://github.com/basartuncay/kvport) - Deno.Kv-compatible client on a SQLite Durable Object, plus a CLI to scan, export, import and verify Deno KV data when moving to Cloudflare.
